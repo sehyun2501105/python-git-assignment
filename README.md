@@ -45,7 +45,8 @@ project_root/
 ![첫번째 캡처] <img width="271" height="53" alt="capture1" src="https://github.com/user-attachments/assets/68cd0080-9e14-4971-a69b-70342a4d889c" />
 
 
-![두번째 캡처](doc/images/capture2.png) 
+![두번째 캡처] <img width="959" height="633" alt="capture2" src="https://github.com/user-attachments/assets/94970480-2f78-482d-b4f5-4cb996b20339" />
+
 
 ---
 
