@@ -51,6 +51,6 @@ project_root/
 ---
 
 ## 5. GitHub Repository URL
-- URL: [https://github.com/sehyun2501105/python-git-assignment]  
+- URL: [https://github.com/sehyun2501105/python-git-assignment]
 
 ---
