@@ -29,11 +29,11 @@ project_root/
    - 기능: [2501105]
 
 2. **두 번째 commit**
-   - commit 메시지: `MODIFY: ~` 또는 `FIX: ~`  
+   - commit 메시지: `MODIFY:app.py`  
    - 수정/추가한 내용: [인세현]  
 
 3. **세 번째 commit**
-   - commit 메시지: `MODIFY: ~` 또는 `FIX: ~`  
+   - commit 메시지: `FIX:app.py`  
    - 수정/추가한 내용: [한양여자대학교]  
 
 ---
@@ -42,11 +42,10 @@ project_root/
 - `capture.png` → commit 완료 상태 화면  
 - `capture2.png` → GitHub push → pull 후 VS Code 화면  
 
-예시:  
-![<img width="271" height="53" alt="capture1" src="https://github.com/user-attachments/assets/61ca1f19-4a92-4c9f-89c1-d63740ad3f3c" />
-](doc/images/capture.png)  
-![<img width="959" height="633" alt="capture2" src="https://github.com/user-attachments/assets/c1fcbe14-a99e-45ae-96f9-db9951a60979" />
-](doc/images/capture2.png)  
+![첫번째 캡처] <img width="271" height="53" alt="capture1" src="https://github.com/user-attachments/assets/68cd0080-9e14-4971-a69b-70342a4d889c" />
+
+
+![두번째 캡처](doc/images/capture2.png) 
 
 ---
 
