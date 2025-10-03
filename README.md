@@ -11,16 +11,17 @@
 
 ## 2. 프로젝트 폴더 구조
 ```
-project_root/
- ├─ src/
- │   └─ app.py
- ├─ doc/
- │   └─ images/
- │       ├─ capture1.png
- │       └─ capture2.png
- └─ README.md
-```
-
+C:.
+│   README.md
+│   tree.txt
+│
+├───doc
+│   └───images
+│           capture1.png
+│           capture2.png
+│
+└───src
+        app.py
 ---
 
 ## 3. 수행 과정
